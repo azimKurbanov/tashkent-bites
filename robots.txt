@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azimkurbanov.github.io/tashkent-bites/sitemap.xml
